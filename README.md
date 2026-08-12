@@ -1,6 +1,6 @@
  Memory Matrix: Resonance
 
-An innovative terminal-based audio-visual memory puzzle built using **C Programming** for 1st-semester engineering coursework. This project acts as a practical demonstration of **One-Dimensional (1D) Arrays**, loops, and runtime delay configurations.
+An innovative terminal-based audio-visual memory puzzle built using **C Programming** for 1st-semester engineering coursework. This project acts as a practical demonstration of One-Dimensional (1D) Arrays, loops, and runtime delay configurations.
 
 # Technical Highlights
 * *1D Array Structuring:* Uses strict linear indexing layout configurations for data insertion and structural tracking loops.
