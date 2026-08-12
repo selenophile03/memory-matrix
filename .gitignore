@@ -1,0 +1,13 @@
+# Ignore compiled executables
+MemoryMatrix
+MemoryMatrix.exe
+
+# Ignore operating system specific metadata files
+.DS_Store
+Thumbs.db
+
+# Ignore build directories or workspace cache files
+.vscode/
+.idea/
+*.o
+*.obj
